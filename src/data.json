@@ -1,0 +1,15 @@
+{
+ "products":[
+ {"id":"gs-101","name":"ClariView Microscope Slides","company":"Aster Lab Supplies","category":"Glassware","description":"Pre-cleaned plain glass slides for routine microscopy.","specs":{"Material":"Soda-lime glass","Dimensions":"75 × 25 mm","Pack size":"50 slides"},"icon":"slides"},
+ {"id":"gs-102","name":"ClariView Frosted Slides","company":"Aster Lab Supplies","category":"Glassware","description":"A separate catalogue item with a frosted writing area.","specs":{"Material":"Soda-lime glass","Dimensions":"75 × 25 mm","Pack size":"50 slides"},"icon":"slides"},
+ {"id":"gs-210","name":"MeasureWell Graduated Cylinder","company":"Fable Glassworks","category":"Measurement","description":"A transparent graduated cylinder with a stable base.","specs":{"Material":"Borosilicate glass","Capacity":"100 mL","Pack size":"1 cylinder"},"icon":"measure"},
+ {"id":"gs-315","name":"BenchGuard Lab Notebook","company":"North Fern Scientific","category":"Accessories","description":"A bound notebook with numbered pages for routine documentation.","specs":{"Pages":"120","Paper":"Grid ruled","Format":"A5"},"icon":"book"}
+ ],
+ "sources":[
+ {"id":"ev-1","catalogueId":"gs-101","title":"Teaching lab slide inventory","year":2025,"claim":"The fixture lists GS-101 in its sample microscopy inventory.","status":"approved","path":"evidence/slide-inventory.html"},
+ {"id":"ev-2","catalogueId":"gs-101","title":"Teaching stockroom receiving record","year":2026,"claim":"The fixture records GS-101 as a separately identified pack of plain slides.","status":"pending","path":"evidence/stockroom.html"},
+ {"id":"ev-3","catalogueId":"gs-102","title":"Look-alike slide catalogue check","year":2026,"claim":"This record names GS-101, not GS-102; it cannot support the frosted slides.","status":"pending","mismatch":true,"path":"evidence/stockroom.html"},
+ {"id":"ev-4","catalogueId":"gs-210","title":"Teaching lab measurement inventory","year":2025,"claim":"The fixture lists GS-210 as a 100 mL cylinder in its sample inventory.","status":"approved","path":"evidence/measurement.html"},
+ {"id":"ev-5","catalogueId":"gs-315","title":"Generic notebook listing","year":2025,"claim":"The record has no exact catalogue identifier.","status":"rejected","mismatch":true,"path":"evidence/notebook.html"}
+ ]
+}
